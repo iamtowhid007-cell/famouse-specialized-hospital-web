@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#E5E7EB"/>
+  <rect x="150" y="80" width="300" height="280" fill="#991B1B" rx="4"/>
+  <rect x="170" y="100" width="60" height="80" fill="#BFDBFE" opacity="0.8"/>
+  <rect x="250" y="100" width="60" height="80" fill="#BFDBFE" opacity="0.8"/>
+  <rect x="330" y="100" width="60" height="80" fill="#BFDBFE" opacity="0.8"/>
+  <rect x="410" y="100" width="20" height="80" fill="#BFDBFE" opacity="0.8"/>
+  <rect x="170" y="200" width="60" height="80" fill="#BFDBFE" opacity="0.8"/>
+  <rect x="250" y="200" width="60" height="80" fill="#BFDBFE" opacity="0.8"/>
+  <rect x="330" y="200" width="60" height="80" fill="#BFDBFE" opacity="0.8"/>
+  <rect x="270" y="290" width="60" height="70" fill="#7F1D1D"/>
+  <rect x="280" y="40" width="40" height="50" fill="#FF6B00"/>
+  <text x="300" y="70" text-anchor="middle" fill="white" font-size="8" font-weight="bold">FAMOUS</text>
+  <text x="300" y="170" text-anchor="middle" fill="white" font-size="10" font-weight="bold">ICU</text>
+  <text x="300" y="185" text-anchor="middle" fill="white" font-size="10" font-weight="bold">CCU</text>
+  <text x="300" y="200" text-anchor="middle" fill="white" font-size="10" font-weight="bold">NICU</text>
+  <text x="300" y="215" text-anchor="middle" fill="white" font-size="8" font-weight="bold">ZICO TOWER</text>
+  <rect x="0" y="360" width="600" height="40" fill="#FF6B00" opacity="0.2"/>
+</svg>
